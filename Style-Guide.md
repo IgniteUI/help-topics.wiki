@@ -1,4 +1,3 @@
-# Style Guide
 This guide includes a few short notes to help you as you write for Ignite UI. [Click here for a blank sample topic for you to use as the basis for your writing.](blank-sample-topic)
 
 Ignite UI help uses [Markdown](http://daringfireball.net/projects/markdown/syntax) (specifically [GitHub flavored Markdown or GFM](https://help.github.com/articles/github-flavored-markdown/)) for the help topics with a few considerations:
