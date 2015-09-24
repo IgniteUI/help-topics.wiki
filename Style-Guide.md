@@ -17,7 +17,7 @@ Every file must begin with a comment-based metadata header that includes the fil
 -->
 ```
 
-> Note: If your document is in AsciiDoc, the metadata is formatted with AsciiDoc comments like this:
+> **Note**: If your document is in AsciiDoc, the metadata is formatted with AsciiDoc comments like this:
 
 ```
 ////
