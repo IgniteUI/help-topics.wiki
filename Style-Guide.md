@@ -16,6 +16,23 @@ Every file must begin with a comment-based metadata header that includes the fil
 |metadata|
 -->
 ```
+
+> Note: If your document is in AsciiDoc, the metadata is formatted with AsciiDoc comments like this:
+
+```
+////
+|metadata|
+{
+    "fileName": "",
+    "controlName": [],
+    "tags": []
+}
+|metadata|
+////
+```
+
+
+
 ## Titles
 Each topic must have a single top-level title prefixed by a single `#`. All other titles must use multiple `#`'s that represent the title level.
 
