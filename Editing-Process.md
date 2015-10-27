@@ -4,7 +4,7 @@ The editing process will vary slightly depending on if you have commit rights or
 If you do not have commit rights to the repository, then you can [submit changes via a pull request](https://help.github.com/articles/using-pull-requests/). Once your request is received then a team member will work with you to edit the topic to make it publish-ready.
 
 ## With Commit Rights
-For those with commit rights, you will:
+For those with commit rights, please read [Contributing & Making Changes](Contributing-&-Making-Changes) then you will:
 
 - Create a branch for your new or edited topic
 - Commit changes to that branch
